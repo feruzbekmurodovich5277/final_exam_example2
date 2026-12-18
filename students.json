@@ -1,26 +1,20 @@
 [
     {
-        "name": "",
-        "surname": "",
-        "age": "",
-        "group": ""
-    },
-    {
-        "name": "",
-        "surname": "",
-        "age": "",
-        "group": ""
-    },
-    {
-        "name": "dafs",
-        "surname": "",
-        "age": "",
-        "group": ""
-    },
-    {
         "name": "Feruz",
         "surname": "Egamshukurov",
         "age": "22",
         "group": "502-guruh"
+    },
+    {
+        "name": "Ali",
+        "surname": "Valiyev",
+        "age": 22,
+        "group": "502-guruh"
+    },
+    {
+        "name": "Vali",
+        "surname": "Aliyev",
+        "age": 24,
+        "group": "402-guruh"
     }
 ]
